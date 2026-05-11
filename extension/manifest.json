@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Deaf Accessibility Overlay",
+  "version": "1.0",
+  "description": "An accessibility overlay that captures speech, simplifies it, and displays it on the screen.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*",
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ]
+}
